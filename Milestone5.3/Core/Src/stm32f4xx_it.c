@@ -47,7 +47,7 @@
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN PFP */
-void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t length);
+// void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t length);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -209,7 +209,7 @@ void EXTI4_IRQHandler(void)
   /* USER CODE END EXTI4_IRQn 0 */
   if (LL_EXTI_IsActiveFlag_0_31(LL_EXTI_LINE_4) != RESET)
   {
-    for (volatile int i = 0; i < 100000; i++);
+    /*for (volatile int i = 0; i < 100000; i++);
     const char *error = "ERROR: PIN 4 RELEASED...\n";
     UART_SendAndReadData(USART2, (const uint8_t *)error, strlen(error));
     LL_EXTI_ClearFlag_0_31(LL_EXTI_LINE_4);
@@ -222,6 +222,7 @@ void EXTI4_IRQHandler(void)
   /* USER CODE END EXTI4_IRQn 1 */
 }
 
+/*
 void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t length){
 
   for (size_t i = 0; i < length; i++){
@@ -236,7 +237,7 @@ void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t len
   //while(!LL_USART_IsActiveFlag_RXNE(USART1)){}
   //LL_USART_ReceiveData8(USART1);
 }
-
+*/
 /* USER CODE BEGIN 1 */
 
 /* USER CODE END 1 */

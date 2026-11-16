@@ -18,10 +18,13 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include <stddef.h> 
+#include <string.h>
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t length);
+uint16_t FPGA_ReadRegister(void);
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -83,7 +86,7 @@ int main(void)
   NVIC_SetPriority(SysTick_IRQn, NVIC_EncodePriority(NVIC_GetPriorityGrouping(),15, 0));
 
   /* USER CODE BEGIN Init */
-
+  const char *msg = "Reading..\n";
   /* USER CODE END Init */
 
   /* Configure the system clock */
@@ -108,11 +111,56 @@ int main(void)
   {
     /* USER CODE END WHILE */
 
+    
+    UART_SendAndReadData(USART2, (const uint8_t *)msg, strlen(msg));
+    uint16_t num = FPGA_ReadRegister();
+    uint8_t tx_buf[2] = {(uint8_t)(num >> 8), (uint8_t)(num & 0xFF)};
+
+    UART_SendAndReadData(USART2, tx_buf, 2);
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
 }
 
+uint16_t FPGA_ReadRegister(){
+
+    uint16_t dummy_byte = 0x00;
+    uint16_t byte_data; 
+
+    // Read Function for 
+    LL_GPIO_ResetOutputPin(GPIOA, LL_GPIO_PIN_1);
+
+    while (!LL_SPI_IsActiveFlag_TXE(SPI1)){}
+
+    LL_SPI_TransmitData16(SPI1, dummy_byte);
+
+
+    while (!LL_SPI_IsActiveFlag_RXNE(SPI1)){}
+
+    byte_data = LL_SPI_ReceiveData16(SPI1);
+
+    while (LL_SPI_IsActiveFlag_BSY(SPI1)){}
+
+    LL_GPIO_SetOutputPin(GPIOA, LL_GPIO_PIN_1);
+
+    return byte_data;
+
+}
+
+void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t length){
+
+  for (size_t i = 0; i < length; i++){
+   while (!LL_USART_IsActiveFlag_TXE(USARTX));
+   LL_USART_TransmitData8(USARTX, data[i]);
+   //while(!LL_USART_IsActiveFlag_RXNE(USART1)){}
+  //  LL_USART_ReceiveData8(USART1);
+  }
+ // while (!LL_USART_IsActiveFlag_TXE(USARTX));
+//  LL_USART_TransmitData8(USARTX, '\n');
+  while (!LL_USART_IsActiveFlag_TC(USARTX)){}
+  //while(!LL_USART_IsActiveFlag_RXNE(USART1)){}
+  //LL_USART_ReceiveData8(USART1);
+}
 /**
   * @brief System Clock Configuration
   * @retval None

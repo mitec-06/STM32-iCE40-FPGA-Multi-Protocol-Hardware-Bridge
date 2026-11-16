@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
   26:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
   27:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /* Includes ------------------------------------------------------------------*/
   28:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** #include "stm32f4xx.h"
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 2
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 2
 
 
   29:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
   83:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
   84:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   uint32_t StopBits;                  /*!< Specifies the number of stop bits transmitted.
   85:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****                                            This parameter can be a value of @ref USART_LL_EC_STOPBI
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 3
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 3
 
 
   86:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  140:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****                                            For more details, refer to description of this function.
  141:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  142:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** } LL_USART_ClockInitTypeDef;
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 4
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 4
 
 
  143:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  197:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   */
  198:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  199:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /** @defgroup USART_LL_EC_PARITY Parity Control
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 5
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 5
 
 
  200:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @{
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  254:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @}
  255:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   */
  256:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 6
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 6
 
 
  257:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /** @defgroup USART_LL_EC_PHASE Clock Phase
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  311:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
  312:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @}
  313:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   */
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 7
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 7
 
 
  314:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  368:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  369:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
  370:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Compute USARTDIV value according to Peripheral Clock and
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 8
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 8
 
 
  371:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         expected Baud Rate in 16 bits sampling mode (32 bits value of USARTDIV is returned)
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  425:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** {
  426:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   CLEAR_BIT(USARTx->CR1, USART_CR1_UE);
  427:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** }
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 9
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 9
 
 
  428:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
@@ -538,7 +538,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  482:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** }
  483:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  484:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 10
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 10
 
 
  485:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Configure simultaneously enabled/disabled states
@@ -598,7 +598,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  539:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @rmtoll CR1          PS            LL_USART_GetParity\n
  540:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         CR1          PCE           LL_USART_GetParity
  541:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @param  USARTx USART Instance
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 11
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 11
 
 
  542:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @retval Returned value can be one of the following values:
@@ -658,7 +658,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  596:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @param  USARTx USART Instance
  597:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @retval Returned value can be one of the following values:
  598:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         @arg @ref LL_USART_DATAWIDTH_8B
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 12
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 12
 
 
  599:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         @arg @ref LL_USART_DATAWIDTH_9B
@@ -718,7 +718,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  653:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         Synchronous mode is supported by the USARTx instance.
  654:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @rmtoll CR2          LBCL          LL_USART_GetLastClkPulseOutput
  655:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @param  USARTx USART Instance
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 13
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 13
 
 
  656:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @retval Returned value can be one of the following values:
@@ -778,7 +778,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  710:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** }
  711:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  712:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 14
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 14
 
 
  713:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Return polarity of the clock output on the SCLK pin in synchronous mode
@@ -838,7 +838,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  767:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  768:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
  769:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Disable Clock output on SCLK pin
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 15
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 15
 
 
  770:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @note   Macro IS_USART_INSTANCE(USARTx) can be used to check whether or not
@@ -898,7 +898,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  824:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  825:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
  826:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Configure Character frame format (Datawidth, Parity control, Stop Bits)
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 16
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 16
 
 
  827:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @note   Call of this function is equivalent to following function call sequence :
@@ -958,7 +958,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  881:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** }
  882:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** 
  883:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** /**
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 17
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 17
 
 
  884:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Enable RTS HW Flow Control
@@ -1018,7 +1018,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  938:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         Hardware Flow control feature is supported by the USARTx instance.
  939:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @rmtoll CR3          RTSE          LL_USART_SetHWFlowCtrl\n
  940:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   *         CR3          CTSE          LL_USART_SetHWFlowCtrl
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 18
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 18
 
 
  941:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @param  USARTx USART Instance
@@ -1078,7 +1078,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  995:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @brief  Indicate if One bit sampling method is enabled
  996:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @rmtoll CR3          ONEBIT        LL_USART_IsEnabledOneBitSamp
  997:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @param  USARTx USART Instance
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 19
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 19
 
 
  998:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h ****   * @retval State of bit (1 or 0).
@@ -1138,7 +1138,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
   53 0014 4018     		adds	r0, r0, r1
   54 0016 4CF1000C 		adc	ip, ip, #0
   55 001a 4FEACC0C 		lsl	ip, ip, #3
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 20
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 20
 
 
   56 001e 4CEA507C 		orr	ip, ip, r0, lsr #29
@@ -1198,7 +1198,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  104 0074 4018     		adds	r0, r0, r1
  105 0076 42F10002 		adc	r2, r2, #0
  106 007a D200     		lsls	r2, r2, #3
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 21
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 21
 
 
  107 007c 42EA5072 		orr	r2, r2, r0, lsr #29
@@ -1258,7 +1258,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
    2:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   ******************************************************************************
    3:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   * @file    stm32f4xx_ll_usart.c
    4:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   * @author  MCD Application Team
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 22
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 22
 
 
    5:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   * @brief   USART LL module driver.
@@ -1318,7 +1318,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
   59:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****  *              divided by the smallest oversampling used on the USART (i.e. 8)    */
   60:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** #define IS_LL_USART_BAUDRATE(__BAUDRATE__) ((__BAUDRATE__) <= 12500000U)
   61:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** 
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 23
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 23
 
 
   62:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** /* __VALUE__ In case of oversampling by 16 and 8, BRR content must be greater than or equal to 16d.
@@ -1378,7 +1378,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  116:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** 
  117:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** /**
  118:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   * @brief  De-initialize USART registers (Registers restored to their default values).
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 24
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 24
 
 
  119:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   * @param  USARTx USART Instance
@@ -1438,7 +1438,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  156:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** #endif /* USART3 */
  157:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** #if defined(USART6)
  158:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   else if (USARTx == USART6)
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 25
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 25
 
 
  175              		.loc 1 158 8 is_stmt 1 view .LVU28
@@ -1498,7 +1498,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  208:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   else if (USARTx == UART9)
  209:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   {
  210:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****     /* Force reset of UART clock */
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 26
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 26
 
 
  211:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****     LL_APB2_GRP1_ForceReset(LL_APB2_GRP1_PERIPH_UART9);
@@ -1558,7 +1558,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
   19:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****       (#) For AHB & APB peripherals, a dummy read to the peripheral register has been
   20:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****           inserted in each LL_{BUS}_GRP{x}_EnableClock() function.
   21:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** 
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 27
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 27
 
 
   22:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   @endverbatim
@@ -1618,7 +1618,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
   76:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(GPIOE)
   77:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #define LL_AHB1_GRP1_PERIPH_GPIOE           RCC_AHB1ENR_GPIOEEN
   78:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #endif /* GPIOE */
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 28
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 28
 
 
   79:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(GPIOF)
@@ -1678,7 +1678,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  133:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** 
  134:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(RCC_AHB2_SUPPORT)
  135:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** /** @defgroup BUS_LL_EC_AHB2_GRP1_PERIPH  AHB2 GRP1 PERIPH
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 29
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 29
 
 
  136:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @{
@@ -1738,7 +1738,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  190:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #endif /* TIM3 */
  191:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(TIM4)
  192:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #define LL_APB1_GRP1_PERIPH_TIM4           RCC_APB1ENR_TIM4EN
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 30
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 30
 
 
  193:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #endif /* TIM4 */
@@ -1798,7 +1798,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  247:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(CAN2)
  248:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #define LL_APB1_GRP1_PERIPH_CAN2           RCC_APB1ENR_CAN2EN
  249:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #endif /* CAN2 */
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 31
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 31
 
 
  250:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(CAN3)
@@ -1858,7 +1858,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  304:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #define LL_APB2_GRP1_PERIPH_EXTI         RCC_APB2ENR_EXTITEN
  305:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #endif /* RCC_APB2ENR_EXTITEN */
  306:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #define LL_APB2_GRP1_PERIPH_TIM9         RCC_APB2ENR_TIM9EN
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 32
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 32
 
 
  307:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** #if defined(TIM10)
@@ -1918,7 +1918,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  361:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1ENR      GPIOFEN            LL_AHB1_GRP1_EnableClock\n
  362:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1ENR      GPIOGEN            LL_AHB1_GRP1_EnableClock\n
  363:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1ENR      GPIOHEN            LL_AHB1_GRP1_EnableClock\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 33
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 33
 
 
  364:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1ENR      GPIOIEN            LL_AHB1_GRP1_EnableClock\n
@@ -1978,7 +1978,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  418:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** /**
  419:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @brief  Check if AHB1 peripheral clock is enabled or not
  420:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @rmtoll AHB1ENR      GPIOAEN            LL_AHB1_GRP1_IsEnabledClock\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 34
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 34
 
 
  421:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1ENR      GPIOBEN            LL_AHB1_GRP1_IsEnabledClock\n
@@ -2038,7 +2038,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  475:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   return (READ_BIT(RCC->AHB1ENR, Periphs) == Periphs);
  476:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** }
  477:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** 
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 35
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 35
 
 
  478:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** /**
@@ -2098,7 +2098,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  532:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   */
  533:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** __STATIC_INLINE void LL_AHB1_GRP1_DisableClock(uint32_t Periphs)
  534:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** {
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 36
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 36
 
 
  535:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   CLEAR_BIT(RCC->AHB1ENR, Periphs);
@@ -2158,7 +2158,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  589:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @rmtoll AHB1RSTR     GPIOARST      LL_AHB1_GRP1_ReleaseReset\n
  590:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1RSTR     GPIOBRST      LL_AHB1_GRP1_ReleaseReset\n
  591:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1RSTR     GPIOCRST      LL_AHB1_GRP1_ReleaseReset\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 37
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 37
 
 
  592:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1RSTR     GPIODRST      LL_AHB1_GRP1_ReleaseReset\n
@@ -2218,7 +2218,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  646:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1LPENR    GPIOILPEN      LL_AHB1_GRP1_EnableClockLowPower\n
  647:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1LPENR    GPIOJLPEN      LL_AHB1_GRP1_EnableClockLowPower\n
  648:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1LPENR    GPIOKLPEN      LL_AHB1_GRP1_EnableClockLowPower\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 38
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 38
 
 
  649:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB1LPENR    CRCLPEN        LL_AHB1_GRP1_EnableClockLowPower\n
@@ -2278,7 +2278,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  703:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   tmpreg = READ_BIT(RCC->AHB1LPENR, Periphs);
  704:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   (void)tmpreg;
  705:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** }
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 39
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 39
 
 
  706:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** 
@@ -2338,7 +2338,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  760:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_AHB1_GRP1_PERIPH_ETHMACTX (*)
  761:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_AHB1_GRP1_PERIPH_ETHMACRX (*)
  762:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_AHB1_GRP1_PERIPH_ETHMACPTP (*)
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 40
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 40
 
 
  763:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_AHB1_GRP1_PERIPH_OTGHS (*)
@@ -2398,7 +2398,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  817:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB2ENR      RNGEN        LL_AHB2_GRP1_IsEnabledClock\n
  818:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         AHB2ENR      OTGFSEN      LL_AHB2_GRP1_IsEnabledClock
  819:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @param  Periphs This parameter can be a combination of the following values:
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 41
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 41
 
 
  820:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_AHB2_GRP1_PERIPH_DCMI (*)
@@ -2458,7 +2458,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  874:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_AHB2_GRP1_PERIPH_OTGFS (*)
  875:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *
  876:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         (*) value not defined in all devices.
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 42
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 42
 
 
  877:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @retval None
@@ -2518,7 +2518,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  931:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   SET_BIT(RCC->AHB2LPENR, Periphs);
  932:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   /* Delay after an RCC peripheral clock enabling */
  933:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   tmpreg = READ_BIT(RCC->AHB2LPENR, Periphs);
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 43
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 43
 
 
  934:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   (void)tmpreg;
@@ -2578,7 +2578,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  988:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   /* Delay after an RCC peripheral clock enabling */
  989:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   tmpreg = READ_BIT(RCC->AHB3ENR, Periphs);
  990:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   (void)tmpreg;
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 44
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 44
 
 
  991:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** }
@@ -2638,7 +2638,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1045:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   SET_BIT(RCC->AHB3RSTR, Periphs);
 1046:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** }
 1047:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** 
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 45
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 45
 
 
 1048:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** /**
@@ -2698,7 +2698,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1102:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** __STATIC_INLINE void LL_AHB3_GRP1_DisableClockLowPower(uint32_t Periphs)
 1103:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** {
 1104:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   CLEAR_BIT(RCC->AHB3LPENR, Periphs);
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 46
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 46
 
 
 1105:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** }
@@ -2758,7 +2758,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1159:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_LPTIM1 (*)
 1160:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_WWDG
 1161:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_SPI2 (*)
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 47
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 47
 
 
 1162:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_SPI3 (*)
@@ -2818,7 +2818,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1216:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     I2C3EN        LL_APB1_GRP1_IsEnabledClock\n
 1217:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     FMPI2C1EN     LL_APB1_GRP1_IsEnabledClock\n
 1218:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     CAN1EN        LL_APB1_GRP1_IsEnabledClock\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 48
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 48
 
 
 1219:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     CAN2EN        LL_APB1_GRP1_IsEnabledClock\n
@@ -2878,7 +2878,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1273:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     TIM5EN        LL_APB1_GRP1_DisableClock\n
 1274:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     TIM6EN        LL_APB1_GRP1_DisableClock\n
 1275:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     TIM7EN        LL_APB1_GRP1_DisableClock\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 49
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 49
 
 
 1276:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1ENR     TIM12EN       LL_APB1_GRP1_DisableClock\n
@@ -2938,7 +2938,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1330:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_UART7 (*)
 1331:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_UART8 (*)
 1332:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_RTCAPB (*)
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 50
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 50
 
 
 1333:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *
@@ -2998,7 +2998,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1387:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_SPI3 (*)
 1388:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_SPDIFRX (*)
 1389:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_USART2
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 51
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 51
 
 
 1390:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_USART3 (*)
@@ -3058,7 +3058,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1444:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1RSTR     UART7RST       LL_APB1_GRP1_ReleaseReset\n
 1445:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1RSTR     UART8RST       LL_APB1_GRP1_ReleaseReset
 1446:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @param  Periphs This parameter can be a combination of the following values:
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 52
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 52
 
 
 1447:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_TIM2 (*)
@@ -3118,7 +3118,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1501:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1LPENR     SPDIFRXLPEN     LL_APB1_GRP1_EnableClockLowPower\n
 1502:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1LPENR     USART2LPEN      LL_APB1_GRP1_EnableClockLowPower\n
 1503:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1LPENR     USART3LPEN      LL_APB1_GRP1_EnableClockLowPower\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 53
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 53
 
 
 1504:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB1LPENR     UART4LPEN       LL_APB1_GRP1_EnableClockLowPower\n
@@ -3178,7 +3178,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1558:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   SET_BIT(RCC->APB1LPENR, Periphs);
 1559:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   /* Delay after an RCC peripheral clock enabling */
 1560:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   tmpreg = READ_BIT(RCC->APB1LPENR, Periphs);
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 54
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 54
 
 
 1561:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   (void)tmpreg;
@@ -3238,7 +3238,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1615:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_UART5 (*)
 1616:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_I2C1
 1617:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_I2C2
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 55
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 55
 
 
 1618:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB1_GRP1_PERIPH_I2C3 (*)
@@ -3298,7 +3298,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1672:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     DFSDM2EN      LL_APB2_GRP1_EnableClock
 1673:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @param  Periphs This parameter can be a combination of the following values:
 1674:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB2_GRP1_PERIPH_TIM1
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 56
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 56
 
 
 1675:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB2_GRP1_PERIPH_TIM8 (*)
@@ -3358,7 +3358,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1729:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     TIM9EN        LL_APB2_GRP1_IsEnabledClock\n
 1730:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     TIM10EN       LL_APB2_GRP1_IsEnabledClock\n
 1731:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     TIM11EN       LL_APB2_GRP1_IsEnabledClock\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 57
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 57
 
 
 1732:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     SPI5EN        LL_APB2_GRP1_IsEnabledClock\n
@@ -3418,7 +3418,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1786:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     SDIOEN        LL_APB2_GRP1_DisableClock\n
 1787:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     SPI1EN        LL_APB2_GRP1_DisableClock\n
 1788:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     SPI4EN        LL_APB2_GRP1_DisableClock\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 58
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 58
 
 
 1789:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2ENR     SYSCFGEN      LL_APB2_GRP1_DisableClock\n
@@ -3478,7 +3478,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1843:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2RSTR     UART9RST       LL_APB2_GRP1_ForceReset\n
 1844:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2RSTR     UART10RST      LL_APB2_GRP1_ForceReset\n
 1845:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2RSTR     ADCRST         LL_APB2_GRP1_ForceReset\n
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 59
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 59
 
 
 1846:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         APB2RSTR     SDIORST        LL_APB2_GRP1_ForceReset\n
@@ -3538,7 +3538,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  200              		.loc 3 1891 3 is_stmt 0 view .LVU36
  201              	.LBE25:
  202              	.LBE24:
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 60
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 60
 
 
  137:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   }
@@ -3598,7 +3598,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1942:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         @arg @ref LL_APB2_GRP1_PERIPH_DFSDM2 (*)
 1943:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *
 1944:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   *         (*) value not defined in all devices.
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 61
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 61
 
 
 1945:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h ****   * @retval None
@@ -3658,7 +3658,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
 1483:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h **** }
  247              		.loc 3 1483 3 view .LVU50
  248 003a 1A6A     		ldr	r2, [r3, #32]
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 62
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 62
 
 
  249 003c 22F40032 		bic	r2, r2, #131072
@@ -3718,7 +3718,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  291              		.loc 3 1949 3 is_stmt 0 view .LVU62
  292              	.LBE39:
  293              	.LBE38:
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 63
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 63
 
 
  126:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** 
@@ -3778,7 +3778,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  254:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   /* Check the parameters */
  255:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   assert_param(IS_UART_INSTANCE(USARTx));
  329              		.loc 1 255 3 view .LVU69
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 64
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 64
 
 
  256:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   assert_param(IS_LL_USART_BAUDRATE(USART_InitStruct->BaudRate));
@@ -3838,7 +3838,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  280:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** 
  281:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****     /*---------------------------- USART CR2 Configuration -----------------------
  282:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****      * Configure USARTx CR2 (Stop bits) with parameters:
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 65
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 65
 
 
  283:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****      * - Stop Bits:          USART_CR2_STOP bits according to USART_InitStruct->StopBits value.
@@ -3898,7 +3898,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  337:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****     else if (USARTx == UART8)
  338:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****     {
  339:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****       periphclk = rcc_clocks.PCLK1_Frequency;
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 66
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 66
 
 
  340:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****     }
@@ -3958,7 +3958,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  368 000e 85B0     		sub	sp, sp, #20
  369              	.LCFI2:
  370              		.cfi_def_cfa_offset 32
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 67
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 67
 
 
  371 0010 0446     		mov	r4, r0
@@ -4018,7 +4018,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  414              	.LBB47:
  951:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** }
  415              		.loc 2 951 3 view .LVU99
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 68
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 68
 
 
  416 003e 4269     		ldr	r2, [r0, #20]
@@ -4078,7 +4078,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  457              		.cfi_def_cfa_offset 12
  458              		@ sp needed
  459 0064 30BD     		pop	{r4, r5, pc}
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 69
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 69
 
 
  460              	.LVL40:
@@ -4138,7 +4138,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  367:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****                            periphclk,
  499              		.loc 1 367 7 view .LVU129
  500 007a AA69     		ldr	r2, [r5, #24]
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 70
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 70
 
 
  501 007c 2046     		mov	r0, r4
@@ -4198,7 +4198,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  542 0006 0023     		movs	r3, #0
  543 0008 4360     		str	r3, [r0, #4]
  393:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   USART_InitStruct->StopBits            = LL_USART_STOPBITS_1;
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 71
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 71
 
 
  544              		.loc 1 393 3 is_stmt 1 view .LVU137
@@ -4258,7 +4258,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  414:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   ErrorStatus status = SUCCESS;
  580              		.loc 1 414 3 view .LVU149
  415:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** 
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 72
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 72
 
 
  416:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c ****   /* Check USART Instance and Clock signal output parameters */
@@ -4318,7 +4318,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  613              	.LVL53:
  778:Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h **** }
  614              		.loc 2 778 3 is_stmt 0 view .LVU164
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 73
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 73
 
 
  615              	.LBE51:
@@ -4378,7 +4378,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  646              		.loc 1 450 7 is_stmt 0 view .LVU174
  647 0028 0A43     		orrs	r2, r2, r1
  648 002a 1343     		orrs	r3, r3, r2
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 74
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 74
 
 
  649 002c 43F40063 		orr	r3, r3, #2048
@@ -4438,7 +4438,7 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  471:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** void LL_USART_ClockStructInit(LL_USART_ClockInitTypeDef *USART_ClockInitStruct)
  472:Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usart.c **** {
  682              		.loc 1 472 1 is_stmt 1 view -0
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 75
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 75
 
 
  683              		.cfi_startproc
@@ -4475,26 +4475,26 @@ ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 1
  709              		.file 6 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f401xe.h"
  710              		.file 7 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h"
  711              		.file 8 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h"
-ARM GAS  C:\Users\chris\AppData\Local\Temp\ccEASkg5.s 			page 76
+ARM GAS  C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s 			page 76
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32f4xx_ll_usart.c
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:22     .text.LL_USART_SetBaudRate:00000000 $t
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:27     .text.LL_USART_SetBaudRate:00000000 LL_USART_SetBaudRate
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:144    .text.LL_USART_SetBaudRate:000000c8 $d
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:149    .text.LL_USART_DeInit:00000000 $t
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:155    .text.LL_USART_DeInit:00000000 LL_USART_DeInit
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:304    .text.LL_USART_DeInit:00000060 $d
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:313    .text.LL_USART_Init:00000000 $t
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:319    .text.LL_USART_Init:00000000 LL_USART_Init
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:515    .text.LL_USART_Init:0000008c $d
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:522    .text.LL_USART_StructInit:00000000 $t
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:528    .text.LL_USART_StructInit:00000000 LL_USART_StructInit
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:566    .text.LL_USART_ClockInit:00000000 $t
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:572    .text.LL_USART_ClockInit:00000000 LL_USART_ClockInit
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:673    .text.LL_USART_ClockStructInit:00000000 $t
-C:\Users\chris\AppData\Local\Temp\ccEASkg5.s:679    .text.LL_USART_ClockStructInit:00000000 LL_USART_ClockStructInit
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:22     .text.LL_USART_SetBaudRate:00000000 $t
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:27     .text.LL_USART_SetBaudRate:00000000 LL_USART_SetBaudRate
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:144    .text.LL_USART_SetBaudRate:000000c8 $d
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:149    .text.LL_USART_DeInit:00000000 $t
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:155    .text.LL_USART_DeInit:00000000 LL_USART_DeInit
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:304    .text.LL_USART_DeInit:00000060 $d
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:313    .text.LL_USART_Init:00000000 $t
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:319    .text.LL_USART_Init:00000000 LL_USART_Init
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:515    .text.LL_USART_Init:0000008c $d
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:522    .text.LL_USART_StructInit:00000000 $t
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:528    .text.LL_USART_StructInit:00000000 LL_USART_StructInit
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:566    .text.LL_USART_ClockInit:00000000 $t
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:572    .text.LL_USART_ClockInit:00000000 LL_USART_ClockInit
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:673    .text.LL_USART_ClockStructInit:00000000 $t
+C:\Users\chris\AppData\Local\Temp\ccpy2BSX.s:679    .text.LL_USART_ClockStructInit:00000000 LL_USART_ClockStructInit
 
 UNDEFINED SYMBOLS
 __aeabi_uldivmod
