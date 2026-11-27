@@ -20,10 +20,12 @@
 #include "main.h"
 #include <stddef.h> 
 #include <string.h>
+#include <stdio.h>
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 void UART_SendAndReadData(USART_TypeDef *USARTX, const uint8_t *data, size_t length);
+int snprintf(char *str, size_t size, const char *format, ...);
 uint16_t FPGA_ReadRegister(void);
 /* USER CODE END Includes */
 
@@ -105,6 +107,7 @@ int main(void)
   LL_SPI_Enable(SPI1);
   /* USER CODE END 2 */
 
+  UART_SendAndReadData(USART2, (const uint8_t *)msg, strlen(msg));
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
@@ -112,11 +115,14 @@ int main(void)
     /* USER CODE END WHILE */
 
     
-    UART_SendAndReadData(USART2, (const uint8_t *)msg, strlen(msg));
+    for (volatile int i = 0; i < 2000000; i++);
     uint16_t num = FPGA_ReadRegister();
-    uint8_t tx_buf[2] = {(uint8_t)(num >> 8), (uint8_t)(num & 0xFF)};
+    char tx_buf[64];
 
-    UART_SendAndReadData(USART2, tx_buf, 2);
+    int len = snprintf(tx_buf, sizeof(tx_buf), "Counter: 0x%04X (%u)\r\n", num, num);
+   // uint8_t tx_buf[2] = {(uint8_t)(num >> 8), (uint8_t)(num & 0xFF)};
+
+    UART_SendAndReadData(USART2, (const uint8_t *)tx_buf, len);
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
@@ -124,26 +130,37 @@ int main(void)
 
 uint16_t FPGA_ReadRegister(){
 
-    uint16_t dummy_byte = 0x00;
-    uint16_t byte_data; 
+  uint8_t high_byte, low_byte;
+    uint8_t dummy_byte = 0x00;
 
     // Read Function for 
-    LL_GPIO_ResetOutputPin(GPIOA, LL_GPIO_PIN_1);
+    LL_GPIO_ResetOutputPin(GPIOA, LL_GPIO_PIN_4);
 
     while (!LL_SPI_IsActiveFlag_TXE(SPI1)){}
 
-    LL_SPI_TransmitData16(SPI1, dummy_byte);
+    LL_SPI_TransmitData8(SPI1, dummy_byte);
 
 
     while (!LL_SPI_IsActiveFlag_RXNE(SPI1)){}
 
-    byte_data = LL_SPI_ReceiveData16(SPI1);
+    high_byte = LL_SPI_ReceiveData8(SPI1);
+
+   // while (LL_SPI_IsActiveFlag_BSY(SPI1)){}
+
+    while (!LL_SPI_IsActiveFlag_TXE(SPI1)){}
+
+    LL_SPI_TransmitData8(SPI1, dummy_byte);
+
+
+    while (!LL_SPI_IsActiveFlag_RXNE(SPI1)){}
+
+    low_byte = LL_SPI_ReceiveData8(SPI1);
 
     while (LL_SPI_IsActiveFlag_BSY(SPI1)){}
 
-    LL_GPIO_SetOutputPin(GPIOA, LL_GPIO_PIN_1);
+    LL_GPIO_SetOutputPin(GPIOA, LL_GPIO_PIN_4);
 
-    return byte_data;
+    return ((uint16_t)high_byte << 8) | low_byte;
 
 }
 
@@ -238,7 +255,7 @@ static void MX_SPI1_Init(void)
   SPI_InitStruct.ClockPolarity = LL_SPI_POLARITY_LOW;
   SPI_InitStruct.ClockPhase = LL_SPI_PHASE_1EDGE;
   SPI_InitStruct.NSS = LL_SPI_NSS_SOFT;
-  SPI_InitStruct.BaudRate = LL_SPI_BAUDRATEPRESCALER_DIV2;
+  SPI_InitStruct.BaudRate = LL_SPI_BAUDRATEPRESCALER_DIV32;
   SPI_InitStruct.BitOrder = LL_SPI_MSB_FIRST;
   SPI_InitStruct.CRCCalculation = LL_SPI_CRCCALCULATION_DISABLE;
   SPI_InitStruct.CRCPoly = 10;
@@ -308,7 +325,7 @@ static void MX_USART2_UART_Init(void)
   */
 static void MX_GPIO_Init(void)
 {
-  LL_EXTI_InitTypeDef EXTI_InitStruct = {0};
+//  LL_EXTI_InitTypeDef EXTI_InitStruct = {0};
   LL_GPIO_InitTypeDef GPIO_InitStruct = {0};
   /* USER CODE BEGIN MX_GPIO_Init_1 */
 
@@ -329,25 +346,7 @@ static void MX_GPIO_Init(void)
   LL_GPIO_Init(SPI_CS_GPIO_Port, &GPIO_InitStruct);
 
   /**/
-  LL_SYSCFG_SetEXTISource(LL_SYSCFG_EXTI_PORTA, LL_SYSCFG_EXTI_LINE4);
-
-  /**/
-  EXTI_InitStruct.Line_0_31 = LL_EXTI_LINE_4;
-  EXTI_InitStruct.LineCommand = ENABLE;
-  EXTI_InitStruct.Mode = LL_EXTI_MODE_IT;
-  EXTI_InitStruct.Trigger = LL_EXTI_TRIGGER_FALLING;
-  LL_EXTI_Init(&EXTI_InitStruct);
-
-  /**/
-  LL_GPIO_SetPinPull(FPGA_INT_GPIO_Port, FPGA_INT_Pin, LL_GPIO_PULL_UP);
-
-  /**/
-  LL_GPIO_SetPinMode(FPGA_INT_GPIO_Port, FPGA_INT_Pin, LL_GPIO_MODE_INPUT);
-
-  /* EXTI interrupt init*/
-  NVIC_SetPriority(EXTI4_IRQn, NVIC_EncodePriority(NVIC_GetPriorityGrouping(),0, 0));
-  NVIC_EnableIRQ(EXTI4_IRQn);
-
+  
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 
   /* USER CODE END MX_GPIO_Init_2 */

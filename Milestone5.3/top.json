@@ -23,7 +23,7 @@
         }
       },
       "cells": {
-        "$specify$808": {
+        "$specify$981": {
           "hide_name": 1,
           "type": "$specify2",
           "parameters": {
@@ -339,7 +339,7 @@
     },
     "$paramod$__ABC9_DELAY\\DELAY=32'00000000000000000000000000010101": {
       "attributes": {
-        "abc9_box_id": "00000000000000000000000000000010",
+        "abc9_box_id": "00000000000000000000000000000001",
         "hdlname": "__ABC9_DELAY",
         "blackbox": "00000000000000000000000000000001",
         "abc9_box": "00000000000000000000000000000001",
@@ -360,7 +360,7 @@
         }
       },
       "cells": {
-        "$specify$808": {
+        "$specify$981": {
           "hide_name": 1,
           "type": "$specify2",
           "parameters": {
@@ -411,7 +411,7 @@
     },
     "$paramod$__ABC9_DELAY\\DELAY=32'00000000000000000000000011001011": {
       "attributes": {
-        "abc9_box_id": "00000000000000000000000000000001",
+        "abc9_box_id": "00000000000000000000000000000010",
         "hdlname": "__ABC9_DELAY",
         "blackbox": "00000000000000000000000000000001",
         "abc9_box": "00000000000000000000000000000001",
@@ -432,7 +432,7 @@
         }
       },
       "cells": {
-        "$specify$808": {
+        "$specify$981": {
           "hide_name": 1,
           "type": "$specify2",
           "parameters": {
@@ -10206,7 +10206,7 @@
       "attributes": {
         "hdlname": "top",
         "top": "00000000000000000000000000000001",
-        "src": "top.v:1.1-36.10"
+        "src": "top.v:1.1-37.10"
       },
       "ports": {
         "clk_line": {
@@ -10235,73 +10235,73 @@
         }
       },
       "cells": {
-        "bit_cnt_SB_DFFSR_Q": {
+        "bit_cnt_SB_DFFE_Q": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
             "D": [ 8 ],
-            "Q": [ 9 ],
-            "R": [ 7 ]
+            "E": [ 9 ],
+            "Q": [ 10 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_1": {
+        "bit_cnt_SB_DFFE_Q_1": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 10 ],
-            "Q": [ 11 ],
-            "R": [ 7 ]
+            "D": [ 11 ],
+            "E": [ 9 ],
+            "Q": [ 12 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_10": {
+        "bit_cnt_SB_DFFE_Q_10": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 12 ],
-            "Q": [ 13 ],
-            "R": [ 7 ]
+            "D": [ 13 ],
+            "E": [ 9 ],
+            "Q": [ 14 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_10_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_10_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10309,7 +10309,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10321,86 +10321,18 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 13 ],
-            "I3": [ 14 ],
-            "O": [ 12 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_10_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 15 ],
-            "CO": [ 14 ],
-            "I0": [ "0" ],
-            "I1": [ 16 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_11": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 17 ],
-            "Q": [ 16 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_11_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 16 ],
+            "I2": [ 14 ],
             "I3": [ 15 ],
-            "O": [ 17 ]
+            "O": [ 13 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_11_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "bit_cnt_SB_DFFE_Q_10_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10409,35 +10341,35 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 18 ],
+            "CI": [ 16 ],
             "CO": [ 15 ],
             "I0": [ "0" ],
-            "I1": [ 19 ]
+            "I1": [ 17 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_12": {
+        "bit_cnt_SB_DFFE_Q_11": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 20 ],
-            "Q": [ 19 ],
-            "R": [ 7 ]
+            "D": [ 18 ],
+            "E": [ 9 ],
+            "Q": [ 17 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_12_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_11_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10445,7 +10377,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10457,18 +10389,18 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 19 ],
-            "I3": [ 18 ],
-            "O": [ 20 ]
+            "I2": [ 17 ],
+            "I3": [ 16 ],
+            "O": [ 18 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_12_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "bit_cnt_SB_DFFE_Q_11_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10477,35 +10409,35 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 21 ],
-            "CO": [ 18 ],
+            "CI": [ 19 ],
+            "CO": [ 16 ],
             "I0": [ "0" ],
-            "I1": [ 22 ]
+            "I1": [ 20 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_13": {
+        "bit_cnt_SB_DFFE_Q_12": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 23 ],
-            "Q": [ 22 ],
-            "R": [ 7 ]
+            "D": [ 21 ],
+            "E": [ 9 ],
+            "Q": [ 20 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_13_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_12_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10513,7 +10445,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10525,18 +10457,18 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 22 ],
-            "I3": [ 21 ],
-            "O": [ 23 ]
+            "I2": [ 20 ],
+            "I3": [ 19 ],
+            "O": [ 21 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_13_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "bit_cnt_SB_DFFE_Q_12_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10545,35 +10477,35 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 24 ],
-            "CO": [ 21 ],
+            "CI": [ 22 ],
+            "CO": [ 19 ],
             "I0": [ "0" ],
-            "I1": [ 25 ]
+            "I1": [ 23 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_14": {
+        "bit_cnt_SB_DFFE_Q_13": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 26 ],
-            "Q": [ 25 ],
-            "R": [ 7 ]
+            "D": [ 24 ],
+            "E": [ 9 ],
+            "Q": [ 23 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_14_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_13_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10581,7 +10513,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10593,34 +10525,102 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 25 ],
-            "I3": [ 24 ],
-            "O": [ 26 ]
+            "I2": [ 23 ],
+            "I3": [ 22 ],
+            "O": [ 24 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_15": {
+        "bit_cnt_SB_DFFE_Q_13_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
-          "type": "SB_DFFSR",
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 25 ],
+            "CO": [ 22 ],
+            "I0": [ "0" ],
+            "I1": [ 26 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_14": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "Q": "output",
-            "R": "input"
+            "E": "input",
+            "Q": "output"
           },
           "connections": {
             "C": [ 6 ],
             "D": [ 27 ],
-            "Q": [ 24 ],
-            "R": [ 7 ]
+            "E": [ 9 ],
+            "Q": [ 26 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_15_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_14_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 26 ],
+            "I3": [ 25 ],
+            "O": [ 27 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_15": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 28 ],
+            "E": [ 9 ],
+            "Q": [ 25 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_15_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10641,11 +10641,11 @@
             "I0": [ "0" ],
             "I1": [ "0" ],
             "I2": [ "0" ],
-            "I3": [ 24 ],
-            "O": [ 27 ]
+            "I3": [ 25 ],
+            "O": [ 28 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_1_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_1_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10653,7 +10653,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10665,18 +10665,608 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 11 ],
-            "I3": [ 28 ],
-            "O": [ 10 ]
+            "I2": [ 12 ],
+            "I3": [ 29 ],
+            "O": [ 11 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "bit_cnt_SB_DFFE_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 30 ],
+            "CO": [ 29 ],
+            "I0": [ "0" ],
+            "I1": [ 31 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_2": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 32 ],
+            "E": [ 9 ],
+            "Q": [ 31 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_2_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 31 ],
+            "I3": [ 30 ],
+            "O": [ 32 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_2_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 33 ],
+            "CO": [ 30 ],
+            "I0": [ "0" ],
+            "I1": [ 34 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_3": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 35 ],
+            "E": [ 9 ],
+            "Q": [ 34 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_3_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 34 ],
+            "I3": [ 33 ],
+            "O": [ 35 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_3_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 36 ],
+            "CO": [ 33 ],
+            "I0": [ "0" ],
+            "I1": [ 37 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_4": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 38 ],
+            "E": [ 9 ],
+            "Q": [ 37 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_4_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 37 ],
+            "I3": [ 36 ],
+            "O": [ 38 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_4_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 39 ],
+            "CO": [ 36 ],
+            "I0": [ "0" ],
+            "I1": [ 40 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_5": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 41 ],
+            "E": [ 9 ],
+            "Q": [ 40 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_5_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 40 ],
+            "I3": [ 39 ],
+            "O": [ 41 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_5_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 42 ],
+            "CO": [ 39 ],
+            "I0": [ "0" ],
+            "I1": [ 43 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_6": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 44 ],
+            "E": [ 9 ],
+            "Q": [ 43 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_6_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 43 ],
+            "I3": [ 42 ],
+            "O": [ 44 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_6_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 45 ],
+            "CO": [ 42 ],
+            "I0": [ "0" ],
+            "I1": [ 46 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_7": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 47 ],
+            "E": [ 9 ],
+            "Q": [ 46 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_7_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 46 ],
+            "I3": [ 45 ],
+            "O": [ 47 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_7_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 48 ],
+            "CO": [ 45 ],
+            "I0": [ "0" ],
+            "I1": [ 49 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_8": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 50 ],
+            "E": [ 9 ],
+            "Q": [ 49 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_8_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 49 ],
+            "I3": [ 48 ],
+            "O": [ 50 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_8_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 51 ],
+            "CO": [ 48 ],
+            "I0": [ "0" ],
+            "I1": [ 52 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_9": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 53 ],
+            "E": [ 9 ],
+            "Q": [ 52 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_9_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 52 ],
+            "I3": [ 51 ],
+            "O": [ 53 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_9_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 15 ],
+            "CO": [ 51 ],
+            "I0": [ "0" ],
+            "I1": [ 14 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 10 ],
+            "I3": [ 54 ],
+            "O": [ 8 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10686,42 +11276,145 @@
           },
           "connections": {
             "CI": [ 29 ],
-            "CO": [ 28 ],
+            "CO": [ 54 ],
             "I0": [ "0" ],
-            "I1": [ 30 ]
+            "I1": [ 12 ]
           }
         },
-        "bit_cnt_SB_DFFSR_Q_2": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 31 ],
-            "Q": [ 30 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_2_D_SB_LUT4_O": {
+        "bit_cnt_SB_DFFE_Q_E_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "0110100110010110"
+            "LUT_INIT": "1000000000000000"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 55 ],
+            "I1": [ 56 ],
+            "I2": [ 57 ],
+            "I3": [ 58 ],
+            "O": [ 9 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_E_SB_LUT4_O_I0_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000010000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 59 ],
+            "I1": [ 60 ],
+            "I2": [ 61 ],
+            "I3": [ 62 ],
+            "O": [ 58 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_E_SB_LUT4_O_I0_SB_LUT4_O_1": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000000001000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 63 ],
+            "I1": [ 64 ],
+            "I2": [ 65 ],
+            "I3": [ 66 ],
+            "O": [ 55 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_E_SB_LUT4_O_I0_SB_LUT4_O_2": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000000000001"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 67 ],
+            "I1": [ 68 ],
+            "I2": [ 69 ],
+            "I3": [ 70 ],
+            "O": [ 56 ]
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_E_SB_LUT4_O_I0_SB_LUT4_O_3": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0001000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 71 ],
+            "I1": [ 72 ],
+            "I2": [ 73 ],
+            "I3": [ 74 ],
+            "O": [ 57 ]
+          }
+        },
+        "cs_active_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000011111111"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:12.34-13.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10733,552 +11426,9 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 30 ],
-            "I3": [ 29 ],
-            "O": [ 31 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_2_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 32 ],
-            "CO": [ 29 ],
-            "I0": [ "0" ],
-            "I1": [ 33 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_3": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 34 ],
-            "Q": [ 33 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_3_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 33 ],
-            "I3": [ 32 ],
-            "O": [ 34 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_3_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 35 ],
-            "CO": [ 32 ],
-            "I0": [ "0" ],
-            "I1": [ 36 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_4": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 37 ],
-            "Q": [ 36 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_4_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 36 ],
-            "I3": [ 35 ],
-            "O": [ 37 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_4_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 38 ],
-            "CO": [ 35 ],
-            "I0": [ "0" ],
-            "I1": [ 39 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_5": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 40 ],
-            "Q": [ 39 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_5_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 39 ],
-            "I3": [ 38 ],
-            "O": [ 40 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_5_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 41 ],
-            "CO": [ 38 ],
-            "I0": [ "0" ],
-            "I1": [ 42 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_6": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 43 ],
-            "Q": [ 42 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_6_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 42 ],
-            "I3": [ 41 ],
-            "O": [ 43 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_6_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 44 ],
-            "CO": [ 41 ],
-            "I0": [ "0" ],
-            "I1": [ 45 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_7": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 46 ],
-            "Q": [ 45 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_7_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 45 ],
-            "I3": [ 44 ],
-            "O": [ 46 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_7_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 47 ],
-            "CO": [ 44 ],
-            "I0": [ "0" ],
-            "I1": [ 48 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_8": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 49 ],
-            "Q": [ 48 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_8_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 48 ],
-            "I3": [ 47 ],
-            "O": [ 49 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_8_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 50 ],
-            "CO": [ 47 ],
-            "I0": [ "0" ],
-            "I1": [ 51 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_9": {
-          "hide_name": 0,
-          "type": "SB_DFFSR",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "Q": "output",
-            "R": "input"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 52 ],
-            "Q": [ 51 ],
-            "R": [ 7 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_9_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 51 ],
-            "I3": [ 50 ],
-            "O": [ 52 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_9_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 14 ],
-            "CO": [ 50 ],
-            "I0": [ "0" ],
-            "I1": [ 13 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ "0" ],
-            "I2": [ 9 ],
-            "I3": [ 53 ],
-            "O": [ 8 ]
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 28 ],
-            "CO": [ 53 ],
-            "I0": [ "0" ],
-            "I1": [ 11 ]
+            "I2": [ "0" ],
+            "I3": [ 75 ],
+            "O": [ 76 ]
           }
         },
         "cs_sync_SB_DFF_Q": {
@@ -11288,7 +11438,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
           },
           "port_directions": {
             "C": "input",
@@ -11297,8 +11447,8 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 54 ],
-            "Q": [ 55 ]
+            "D": [ 75 ],
+            "Q": [ 77 ]
           }
         },
         "cs_sync_SB_DFF_Q_1": {
@@ -11308,7 +11458,27 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 78 ],
+            "Q": [ 75 ]
+          }
+        },
+        "cs_sync_SB_DFF_Q_2": {
+          "hide_name": 0,
+          "type": "SB_DFF",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
           },
           "port_directions": {
             "C": "input",
@@ -11318,7 +11488,57 @@
           "connections": {
             "C": [ 6 ],
             "D": [ 3 ],
-            "Q": [ 54 ]
+            "Q": [ 78 ]
+          }
+        },
+        "cs_sync_SB_LUT4_I2": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "1111111100001111"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:17.34-18.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 77 ],
+            "I3": [ 75 ],
+            "O": [ 79 ]
+          }
+        },
+        "cs_sync_SB_LUT4_I2_O_SB_LUT4_I2": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "1111111100001111"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:17.34-18.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 79 ],
+            "I3": [ 9 ],
+            "O": [ 80 ]
           }
         },
         "miso_line_$_TBUF__Y": {
@@ -11335,36 +11555,397 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 56 ],
-            "E": [ 57 ],
+            "A": [ 81 ],
+            "E": [ 76 ],
             "Y": [ 5 ]
           }
         },
-        "rec_cnt_SB_DFFESR_Q": {
+        "prescaler_SB_DFFSR_Q": {
           "hide_name": 0,
-          "type": "SB_DFFESR",
+          "type": "SB_DFFSR",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:24.66-24.119"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
           },
           "port_directions": {
             "C": "input",
             "D": "input",
-            "E": "input",
             "Q": "output",
             "R": "input"
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 58 ],
-            "E": [ 59 ],
-            "Q": [ 60 ],
-            "R": [ 57 ]
+            "D": [ 82 ],
+            "Q": [ 63 ],
+            "R": [ 80 ]
           }
         },
-        "rec_cnt_SB_DFFESR_Q_R_SB_LUT4_O": {
+        "prescaler_SB_DFFSR_Q_1": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 83 ],
+            "Q": [ 64 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_10": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 84 ],
+            "Q": [ 61 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_10_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 61 ],
+            "I3": [ 85 ],
+            "O": [ 84 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_10_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 86 ],
+            "CO": [ 85 ],
+            "I0": [ "0" ],
+            "I1": [ 62 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_11": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 87 ],
+            "Q": [ 62 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_11_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 62 ],
+            "I3": [ 86 ],
+            "O": [ 87 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_11_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 88 ],
+            "CO": [ 86 ],
+            "I0": [ "0" ],
+            "I1": [ 67 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_12": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 89 ],
+            "Q": [ 67 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_12_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 67 ],
+            "I3": [ 88 ],
+            "O": [ 89 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_12_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 90 ],
+            "CO": [ 88 ],
+            "I0": [ "0" ],
+            "I1": [ 68 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_13": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 91 ],
+            "Q": [ 68 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_13_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 68 ],
+            "I3": [ 90 ],
+            "O": [ 91 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_13_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 70 ],
+            "CO": [ 90 ],
+            "I0": [ "0" ],
+            "I1": [ 69 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_14": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 92 ],
+            "Q": [ 69 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_14_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 69 ],
+            "I3": [ 70 ],
+            "O": [ 92 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_15": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 93 ],
+            "Q": [ 70 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_15_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11385,8 +11966,668 @@
             "I0": [ "0" ],
             "I1": [ "0" ],
             "I2": [ "0" ],
-            "I3": [ 55 ],
-            "O": [ 57 ]
+            "I3": [ 70 ],
+            "O": [ 93 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_1_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 64 ],
+            "I3": [ 94 ],
+            "O": [ 83 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 95 ],
+            "CO": [ 94 ],
+            "I0": [ "0" ],
+            "I1": [ 65 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_2": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 96 ],
+            "Q": [ 65 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_2_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 65 ],
+            "I3": [ 95 ],
+            "O": [ 96 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_2_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 97 ],
+            "CO": [ 95 ],
+            "I0": [ "0" ],
+            "I1": [ 66 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_3": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 98 ],
+            "Q": [ 66 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_3_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 66 ],
+            "I3": [ 97 ],
+            "O": [ 98 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_3_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 99 ],
+            "CO": [ 97 ],
+            "I0": [ "0" ],
+            "I1": [ 71 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_4": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 100 ],
+            "Q": [ 71 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_4_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 71 ],
+            "I3": [ 99 ],
+            "O": [ 100 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_4_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 101 ],
+            "CO": [ 99 ],
+            "I0": [ "0" ],
+            "I1": [ 72 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_5": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 102 ],
+            "Q": [ 72 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_5_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 72 ],
+            "I3": [ 101 ],
+            "O": [ 102 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_5_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 103 ],
+            "CO": [ 101 ],
+            "I0": [ "0" ],
+            "I1": [ 73 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_6": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 104 ],
+            "Q": [ 73 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_6_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 73 ],
+            "I3": [ 103 ],
+            "O": [ 104 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_6_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 105 ],
+            "CO": [ 103 ],
+            "I0": [ "0" ],
+            "I1": [ 74 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_7": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 106 ],
+            "Q": [ 74 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_7_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 74 ],
+            "I3": [ 105 ],
+            "O": [ 106 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_7_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 107 ],
+            "CO": [ 105 ],
+            "I0": [ "0" ],
+            "I1": [ 59 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_8": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 108 ],
+            "Q": [ 59 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_8_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 59 ],
+            "I3": [ 107 ],
+            "O": [ 108 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_8_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 109 ],
+            "CO": [ 107 ],
+            "I0": [ "0" ],
+            "I1": [ 60 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_9": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 110 ],
+            "Q": [ 60 ],
+            "R": [ 80 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_9_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 60 ],
+            "I3": [ 109 ],
+            "O": [ 110 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_9_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 85 ],
+            "CO": [ 109 ],
+            "I0": [ "0" ],
+            "I1": [ 61 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 63 ],
+            "I3": [ 111 ],
+            "O": [ 82 ]
+          }
+        },
+        "prescaler_SB_DFFSR_Q_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 94 ],
+            "CO": [ 111 ],
+            "I0": [ "0" ],
+            "I1": [ 64 ]
+          }
+        },
+        "rec_cnt_SB_DFFESR_Q": {
+          "hide_name": 0,
+          "type": "SB_DFFESR",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:24.66-24.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 6 ],
+            "D": [ 25 ],
+            "E": [ 112 ],
+            "Q": [ 113 ],
+            "R": [ 79 ]
           }
         },
         "rec_cnt_SB_DFFE_Q": {
@@ -11396,7 +12637,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11406,9 +12647,9 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 61 ],
-            "E": [ 59 ],
-            "Q": [ 56 ]
+            "D": [ 114 ],
+            "E": [ 112 ],
+            "Q": [ 81 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_1": {
@@ -11418,7 +12659,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11428,9 +12669,9 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 62 ],
-            "E": [ 59 ],
-            "Q": [ 63 ]
+            "D": [ 115 ],
+            "E": [ 112 ],
+            "Q": [ 116 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_10": {
@@ -11440,7 +12681,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11450,16 +12691,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 64 ],
-            "E": [ 59 ],
-            "Q": [ 65 ]
+            "D": [ 117 ],
+            "E": [ 112 ],
+            "Q": [ 118 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_10_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11474,10 +12715,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 66 ],
-            "I2": [ 67 ],
-            "I3": [ 55 ],
-            "O": [ 64 ]
+            "I1": [ 14 ],
+            "I2": [ 119 ],
+            "I3": [ 79 ],
+            "O": [ 117 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_11": {
@@ -11487,7 +12728,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11497,16 +12738,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 68 ],
-            "E": [ 59 ],
-            "Q": [ 67 ]
+            "D": [ 120 ],
+            "E": [ 112 ],
+            "Q": [ 119 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_11_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11521,10 +12762,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 69 ],
-            "I2": [ 70 ],
-            "I3": [ 55 ],
-            "O": [ 68 ]
+            "I1": [ 17 ],
+            "I2": [ 121 ],
+            "I3": [ 79 ],
+            "O": [ 120 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_12": {
@@ -11534,7 +12775,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11544,16 +12785,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 71 ],
-            "E": [ 59 ],
-            "Q": [ 70 ]
+            "D": [ 122 ],
+            "E": [ 112 ],
+            "Q": [ 121 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_12_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11568,10 +12809,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 72 ],
-            "I2": [ 73 ],
-            "I3": [ 55 ],
-            "O": [ 71 ]
+            "I1": [ 20 ],
+            "I2": [ 123 ],
+            "I3": [ 79 ],
+            "O": [ 122 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_13": {
@@ -11581,7 +12822,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11591,16 +12832,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 74 ],
-            "E": [ 59 ],
-            "Q": [ 73 ]
+            "D": [ 124 ],
+            "E": [ 112 ],
+            "Q": [ 123 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_13_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100111111000000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11615,10 +12856,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 75 ],
-            "I2": [ 55 ],
-            "I3": [ 76 ],
-            "O": [ 74 ]
+            "I1": [ 23 ],
+            "I2": [ 125 ],
+            "I3": [ 79 ],
+            "O": [ 124 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_14": {
@@ -11628,7 +12869,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11638,16 +12879,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 77 ],
-            "E": [ 59 ],
-            "Q": [ 76 ]
+            "D": [ 126 ],
+            "E": [ 112 ],
+            "Q": [ 125 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_14_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1111001111000000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11662,17 +12903,17 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 55 ],
-            "I2": [ 78 ],
-            "I3": [ 60 ],
-            "O": [ 77 ]
+            "I1": [ 26 ],
+            "I2": [ 113 ],
+            "I3": [ 79 ],
+            "O": [ 126 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_1_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11687,10 +12928,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 79 ],
-            "I2": [ 80 ],
-            "I3": [ 55 ],
-            "O": [ 62 ]
+            "I1": [ 12 ],
+            "I2": [ 127 ],
+            "I3": [ 79 ],
+            "O": [ 115 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_2": {
@@ -11700,7 +12941,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11710,16 +12951,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 81 ],
-            "E": [ 59 ],
-            "Q": [ 80 ]
+            "D": [ 128 ],
+            "E": [ 112 ],
+            "Q": [ 127 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_2_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11734,10 +12975,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 82 ],
-            "I2": [ 83 ],
-            "I3": [ 55 ],
-            "O": [ 81 ]
+            "I1": [ 31 ],
+            "I2": [ 129 ],
+            "I3": [ 79 ],
+            "O": [ 128 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_3": {
@@ -11747,7 +12988,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11757,16 +12998,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 84 ],
-            "E": [ 59 ],
-            "Q": [ 83 ]
+            "D": [ 130 ],
+            "E": [ 112 ],
+            "Q": [ 129 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_3_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11781,10 +13022,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 85 ],
-            "I2": [ 86 ],
-            "I3": [ 55 ],
-            "O": [ 84 ]
+            "I1": [ 34 ],
+            "I2": [ 131 ],
+            "I3": [ 79 ],
+            "O": [ 130 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_4": {
@@ -11794,7 +13035,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11804,16 +13045,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 87 ],
-            "E": [ 59 ],
-            "Q": [ 86 ]
+            "D": [ 132 ],
+            "E": [ 112 ],
+            "Q": [ 131 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_4_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11828,10 +13069,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 88 ],
-            "I2": [ 89 ],
-            "I3": [ 55 ],
-            "O": [ 87 ]
+            "I1": [ 37 ],
+            "I2": [ 133 ],
+            "I3": [ 79 ],
+            "O": [ 132 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_5": {
@@ -11841,7 +13082,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11851,16 +13092,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 90 ],
-            "E": [ 59 ],
-            "Q": [ 89 ]
+            "D": [ 134 ],
+            "E": [ 112 ],
+            "Q": [ 133 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_5_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11875,10 +13116,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 91 ],
-            "I2": [ 92 ],
-            "I3": [ 55 ],
-            "O": [ 90 ]
+            "I1": [ 40 ],
+            "I2": [ 135 ],
+            "I3": [ 79 ],
+            "O": [ 134 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_6": {
@@ -11888,7 +13129,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11898,16 +13139,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 93 ],
-            "E": [ 59 ],
-            "Q": [ 92 ]
+            "D": [ 136 ],
+            "E": [ 112 ],
+            "Q": [ 135 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_6_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11922,10 +13163,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 94 ],
-            "I2": [ 95 ],
-            "I3": [ 55 ],
-            "O": [ 93 ]
+            "I1": [ 43 ],
+            "I2": [ 137 ],
+            "I3": [ 79 ],
+            "O": [ 136 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_7": {
@@ -11935,7 +13176,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11945,16 +13186,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 96 ],
-            "E": [ 59 ],
-            "Q": [ 95 ]
+            "D": [ 138 ],
+            "E": [ 112 ],
+            "Q": [ 137 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_7_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -11969,10 +13210,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 97 ],
-            "I2": [ 98 ],
-            "I3": [ 55 ],
-            "O": [ 96 ]
+            "I1": [ 46 ],
+            "I2": [ 139 ],
+            "I3": [ 79 ],
+            "O": [ 138 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_8": {
@@ -11982,7 +13223,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -11992,16 +13233,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 99 ],
-            "E": [ 59 ],
-            "Q": [ 98 ]
+            "D": [ 140 ],
+            "E": [ 112 ],
+            "Q": [ 139 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_8_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -12016,10 +13257,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 100 ],
-            "I2": [ 101 ],
-            "I3": [ 55 ],
-            "O": [ 99 ]
+            "I1": [ 49 ],
+            "I2": [ 141 ],
+            "I3": [ 79 ],
+            "O": [ 140 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_9": {
@@ -12029,7 +13270,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
           },
           "port_directions": {
             "C": "input",
@@ -12039,16 +13280,16 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 102 ],
-            "E": [ 59 ],
-            "Q": [ 101 ]
+            "D": [ 142 ],
+            "E": [ 112 ],
+            "Q": [ 141 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_9_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -12063,17 +13304,17 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 103 ],
-            "I2": [ 65 ],
-            "I3": [ 55 ],
-            "O": [ 102 ]
+            "I1": [ 52 ],
+            "I2": [ 118 ],
+            "I3": [ 79 ],
+            "O": [ 142 ]
           }
         },
         "rec_cnt_SB_DFFE_Q_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1100110011110000"
+            "LUT_INIT": "1111000011001100"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
@@ -12088,10 +13329,10 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 104 ],
-            "I2": [ 63 ],
-            "I3": [ 55 ],
-            "O": [ 61 ]
+            "I1": [ 10 ],
+            "I2": [ 116 ],
+            "I3": [ 79 ],
+            "O": [ 114 ]
           }
         },
         "sclk_sync_SB_DFF_Q": {
@@ -12101,7 +13342,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
           },
           "port_directions": {
             "C": "input",
@@ -12110,8 +13351,8 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 105 ],
-            "Q": [ 106 ]
+            "D": [ 143 ],
+            "Q": [ 144 ]
           }
         },
         "sclk_sync_SB_DFF_Q_1": {
@@ -12121,7 +13362,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
           },
           "port_directions": {
             "C": "input",
@@ -12130,8 +13371,8 @@
           },
           "connections": {
             "C": [ 6 ],
-            "D": [ 107 ],
-            "Q": [ 105 ]
+            "D": [ 145 ],
+            "Q": [ 143 ]
           }
         },
         "sclk_sync_SB_DFF_Q_2": {
@@ -12141,7 +13382,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
+            "src": "top.v:16.1-36.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:2.51-2.90"
           },
           "port_directions": {
             "C": "input",
@@ -12151,18 +13392,18 @@
           "connections": {
             "C": [ 6 ],
             "D": [ 2 ],
-            "Q": [ 107 ]
+            "Q": [ 145 ]
           }
         },
-        "sclk_sync_SB_LUT4_I1": {
+        "sclk_sync_SB_LUT4_I0": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "1111001111110000"
+            "LUT_INIT": "0000110000001110"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:22.34-23.52"
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -12172,580 +13413,244 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ "0" ],
-            "I1": [ 106 ],
-            "I2": [ 55 ],
-            "I3": [ 105 ],
-            "O": [ 59 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 9 ],
-            "E": [ 7 ],
-            "Q": [ 104 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_1": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 11 ],
-            "E": [ 7 ],
-            "Q": [ 79 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_10": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 13 ],
-            "E": [ 7 ],
-            "Q": [ 66 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_11": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 16 ],
-            "E": [ 7 ],
-            "Q": [ 69 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_12": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 19 ],
-            "E": [ 7 ],
-            "Q": [ 72 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_13": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 22 ],
-            "E": [ 7 ],
-            "Q": [ 75 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_14": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 25 ],
-            "E": [ 7 ],
-            "Q": [ 78 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_15": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 24 ],
-            "E": [ 7 ],
-            "Q": [ 58 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_2": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 30 ],
-            "E": [ 7 ],
-            "Q": [ 82 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_3": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 33 ],
-            "E": [ 7 ],
-            "Q": [ 85 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_4": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 36 ],
-            "E": [ 7 ],
-            "Q": [ 88 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_5": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 39 ],
-            "E": [ 7 ],
-            "Q": [ 91 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_6": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 42 ],
-            "E": [ 7 ],
-            "Q": [ 94 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_7": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 45 ],
-            "E": [ 7 ],
-            "Q": [ 97 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_8": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 48 ],
-            "E": [ 7 ],
-            "Q": [ 100 ]
-          }
-        },
-        "window_cnt_SB_DFFE_Q_9": {
-          "hide_name": 0,
-          "type": "SB_DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.v:16.1-35.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/ff_map.v:5.57-5.103"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "C": [ 6 ],
-            "D": [ 51 ],
-            "E": [ 7 ],
-            "Q": [ 103 ]
+            "I0": [ 144 ],
+            "I1": [ 77 ],
+            "I2": [ 75 ],
+            "I3": [ 143 ],
+            "O": [ 112 ]
           }
         }
       },
       "netnames": {
         "bit_cnt": {
           "hide_name": 0,
-          "bits": [ 24, 25, 22, 19, 16, 13, 51, 48, 45, 42, 39, 36, 33, 30, 11, 9 ],
+          "bits": [ 25, 26, 23, 20, 17, 14, 52, 49, 46, 43, 40, 37, 34, 31, 12, 10 ],
           "attributes": {
             "src": "top.v:6.11-6.18"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_10_D": {
+        "bit_cnt_SB_DFFE_Q_10_D": {
           "hide_name": 0,
-          "bits": [ 12 ],
+          "bits": [ 13 ],
           "attributes": {
           }
         },
-        "bit_cnt_SB_DFFSR_Q_10_D_SB_LUT4_O_I3": {
-          "hide_name": 0,
-          "bits": [ 14 ],
-          "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_11_D": {
-          "hide_name": 0,
-          "bits": [ 17 ],
-          "attributes": {
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_11_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_10_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 15 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_12_D": {
-          "hide_name": 0,
-          "bits": [ 20 ],
-          "attributes": {
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_12_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_11_D": {
           "hide_name": 0,
           "bits": [ 18 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_13_D": {
+        "bit_cnt_SB_DFFE_Q_11_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 23 ],
+          "bits": [ 16 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_13_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_12_D": {
           "hide_name": 0,
           "bits": [ 21 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_14_D": {
+        "bit_cnt_SB_DFFE_Q_12_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 26 ],
+          "bits": [ 19 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_13_D": {
+          "hide_name": 0,
+          "bits": [ 24 ],
           "attributes": {
           }
         },
-        "bit_cnt_SB_DFFSR_Q_15_D": {
+        "bit_cnt_SB_DFFE_Q_13_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_14_D": {
           "hide_name": 0,
           "bits": [ 27 ],
           "attributes": {
           }
         },
-        "bit_cnt_SB_DFFSR_Q_1_D": {
-          "hide_name": 0,
-          "bits": [ 10 ],
-          "attributes": {
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_1_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_15_D": {
           "hide_name": 0,
           "bits": [ 28 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_2_D": {
+        "bit_cnt_SB_DFFE_Q_1_D": {
           "hide_name": 0,
-          "bits": [ 31 ],
+          "bits": [ 11 ],
           "attributes": {
           }
         },
-        "bit_cnt_SB_DFFSR_Q_2_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_1_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 29 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_3_D": {
-          "hide_name": 0,
-          "bits": [ 34 ],
-          "attributes": {
-          }
-        },
-        "bit_cnt_SB_DFFSR_Q_3_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_2_D": {
           "hide_name": 0,
           "bits": [ 32 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_4_D": {
+        "bit_cnt_SB_DFFE_Q_2_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 37 ],
+          "bits": [ 30 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_4_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_3_D": {
           "hide_name": 0,
           "bits": [ 35 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_5_D": {
+        "bit_cnt_SB_DFFE_Q_3_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 40 ],
+          "bits": [ 33 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_5_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_4_D": {
           "hide_name": 0,
           "bits": [ 38 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_6_D": {
+        "bit_cnt_SB_DFFE_Q_4_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 43 ],
+          "bits": [ 36 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_6_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_5_D": {
           "hide_name": 0,
           "bits": [ 41 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_7_D": {
+        "bit_cnt_SB_DFFE_Q_5_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 46 ],
+          "bits": [ 39 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_7_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_6_D": {
           "hide_name": 0,
           "bits": [ 44 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_8_D": {
+        "bit_cnt_SB_DFFE_Q_6_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 49 ],
+          "bits": [ 42 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_8_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_7_D": {
           "hide_name": 0,
           "bits": [ 47 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_9_D": {
+        "bit_cnt_SB_DFFE_Q_7_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 52 ],
+          "bits": [ 45 ],
           "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_9_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_8_D": {
           "hide_name": 0,
           "bits": [ 50 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "bit_cnt_SB_DFFSR_Q_D": {
+        "bit_cnt_SB_DFFE_Q_8_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_9_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_D": {
           "hide_name": 0,
           "bits": [ 8 ],
           "attributes": {
           }
         },
-        "bit_cnt_SB_DFFSR_Q_D_SB_LUT4_O_I3": {
+        "bit_cnt_SB_DFFE_Q_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 53 ],
+          "bits": [ 54 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.v:21.16-21.27|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.v:25.20-25.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_E": {
+          "hide_name": 0,
+          "bits": [ 79, 9 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:6.21-6.22"
+          }
+        },
+        "bit_cnt_SB_DFFE_Q_E_SB_LUT4_O_I0": {
+          "hide_name": 0,
+          "bits": [ 55, 56, 57, 58 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:6.21-6.22"
           }
         },
         "clk": {
@@ -12762,6 +13667,13 @@
             "src": "top.v:1.18-1.26"
           }
         },
+        "cs_active": {
+          "hide_name": 0,
+          "bits": [ 76 ],
+          "attributes": {
+            "src": "top.v:10.8-10.17"
+          }
+        },
         "cs_line": {
           "hide_name": 0,
           "bits": [ 3 ],
@@ -12771,8 +13683,17 @@
         },
         "cs_sync": {
           "hide_name": 0,
-          "bits": [ 54, 55 ],
+          "bits": [ 78, 75, 77 ],
           "attributes": {
+            "src": "top.v:4.10-4.17"
+          }
+        },
+        "cs_sync_SB_LUT4_I2_O": {
+          "hide_name": 0,
+          "bits": [ 40, 135, 79 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/cells_map.v:6.21-6.22"
           }
         },
         "inter_trig": {
@@ -12796,127 +13717,335 @@
             "src": "top.v:1.49-1.58"
           }
         },
-        "rec_cnt": {
+        "prescaler": {
           "hide_name": 0,
-          "bits": [ 60, 76, 73, 70, 67, 65, 101, 98, 95, 92, 89, 86, 83, 80, 63, 56 ],
+          "bits": [ 70, 69, 68, 67, 62, 61, 60, 59, 74, 73, 72, 71, 66, 65, 64, 63 ],
           "attributes": {
-            "src": "top.v:7.11-7.18"
+            "src": "top.v:8.11-8.20"
           }
         },
-        "rec_cnt_SB_DFFESR_Q_R": {
-          "hide_name": 0,
-          "bits": [ 57 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_10_D": {
-          "hide_name": 0,
-          "bits": [ 64 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_11_D": {
-          "hide_name": 0,
-          "bits": [ 68 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_12_D": {
-          "hide_name": 0,
-          "bits": [ 71 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_13_D": {
-          "hide_name": 0,
-          "bits": [ 74 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_14_D": {
-          "hide_name": 0,
-          "bits": [ 77 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_1_D": {
-          "hide_name": 0,
-          "bits": [ 62 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_2_D": {
-          "hide_name": 0,
-          "bits": [ 81 ],
-          "attributes": {
-          }
-        },
-        "rec_cnt_SB_DFFE_Q_3_D": {
+        "prescaler_SB_DFFSR_Q_10_D": {
           "hide_name": 0,
           "bits": [ 84 ],
           "attributes": {
           }
         },
-        "rec_cnt_SB_DFFE_Q_4_D": {
+        "prescaler_SB_DFFSR_Q_10_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 85 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_11_D": {
           "hide_name": 0,
           "bits": [ 87 ],
           "attributes": {
           }
         },
-        "rec_cnt_SB_DFFE_Q_5_D": {
+        "prescaler_SB_DFFSR_Q_11_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 90 ],
+          "bits": [ 86 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_12_D": {
+          "hide_name": 0,
+          "bits": [ 89 ],
           "attributes": {
           }
         },
-        "rec_cnt_SB_DFFE_Q_6_D": {
+        "prescaler_SB_DFFSR_Q_12_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 88 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_13_D": {
+          "hide_name": 0,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_13_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 90 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_14_D": {
+          "hide_name": 0,
+          "bits": [ 92 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_15_D": {
           "hide_name": 0,
           "bits": [ 93 ],
           "attributes": {
           }
         },
-        "rec_cnt_SB_DFFE_Q_7_D": {
+        "prescaler_SB_DFFSR_Q_1_D": {
+          "hide_name": 0,
+          "bits": [ 83 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_1_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 94 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_2_D": {
           "hide_name": 0,
           "bits": [ 96 ],
           "attributes": {
           }
         },
-        "rec_cnt_SB_DFFE_Q_8_D": {
+        "prescaler_SB_DFFSR_Q_2_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 99 ],
+          "bits": [ 95 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_3_D": {
+          "hide_name": 0,
+          "bits": [ 98 ],
           "attributes": {
           }
         },
-        "rec_cnt_SB_DFFE_Q_9_D": {
+        "prescaler_SB_DFFSR_Q_3_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 97 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_4_D": {
+          "hide_name": 0,
+          "bits": [ 100 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_4_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 99 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_5_D": {
           "hide_name": 0,
           "bits": [ 102 ],
           "attributes": {
           }
         },
+        "prescaler_SB_DFFSR_Q_5_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 101 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_6_D": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_6_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 103 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_7_D": {
+          "hide_name": 0,
+          "bits": [ 106 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_7_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 105 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_8_D": {
+          "hide_name": 0,
+          "bits": [ 108 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_8_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 107 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 110 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_9_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 109 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_D": {
+          "hide_name": 0,
+          "bits": [ 82 ],
+          "attributes": {
+          }
+        },
+        "prescaler_SB_DFFSR_Q_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 111 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.v:21.18-21.31|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/arith_map.v:62.5-70.4|C:\\msys64\\mingw64\\bin\\../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "prescaler_SB_DFFSR_Q_R": {
+          "hide_name": 0,
+          "bits": [ 80 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt": {
+          "hide_name": 0,
+          "bits": [ 113, 125, 123, 121, 119, 118, 141, 139, 137, 135, 133, 131, 129, 127, 116, 81 ],
+          "attributes": {
+            "src": "top.v:7.11-7.18"
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_10_D": {
+          "hide_name": 0,
+          "bits": [ 117 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_11_D": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_12_D": {
+          "hide_name": 0,
+          "bits": [ 122 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_13_D": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_14_D": {
+          "hide_name": 0,
+          "bits": [ 126 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_1_D": {
+          "hide_name": 0,
+          "bits": [ 115 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_2_D": {
+          "hide_name": 0,
+          "bits": [ 128 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_3_D": {
+          "hide_name": 0,
+          "bits": [ 130 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_4_D": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_5_D": {
+          "hide_name": 0,
+          "bits": [ 134 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_6_D": {
+          "hide_name": 0,
+          "bits": [ 136 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_7_D": {
+          "hide_name": 0,
+          "bits": [ 138 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_8_D": {
+          "hide_name": 0,
+          "bits": [ 140 ],
+          "attributes": {
+          }
+        },
+        "rec_cnt_SB_DFFE_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 142 ],
+          "attributes": {
+          }
+        },
         "rec_cnt_SB_DFFE_Q_D": {
           "hide_name": 0,
-          "bits": [ 61 ],
+          "bits": [ 114 ],
           "attributes": {
           }
         },
         "sclk_sync": {
           "hide_name": 0,
-          "bits": [ 107, 105, 106 ],
+          "bits": [ 145, 143, 144 ],
           "attributes": {
             "src": "top.v:3.10-3.19"
           }
         },
-        "sclk_sync_SB_LUT4_I1_O": {
+        "sclk_sync_SB_LUT4_I0_O": {
           "hide_name": 0,
-          "bits": [ 59 ],
+          "bits": [ 112 ],
           "attributes": {
-          }
-        },
-        "window_cnt": {
-          "hide_name": 0,
-          "bits": [ 58, 78, 75, 72, 69, 66, 103, 100, 97, 94, 91, 88, 85, 82, 79, 104 ],
-          "attributes": {
-            "src": "top.v:8.11-8.21"
           }
         }
       }

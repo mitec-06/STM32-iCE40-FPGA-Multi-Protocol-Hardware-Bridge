@@ -209,7 +209,7 @@ void EXTI4_IRQHandler(void)
   /* USER CODE END EXTI4_IRQn 0 */
   if (LL_EXTI_IsActiveFlag_0_31(LL_EXTI_LINE_4) != RESET)
   {
-    /*for (volatile int i = 0; i < 100000; i++);
+    for (volatile int i = 0; i < 100000; i++);
     const char *error = "ERROR: PIN 4 RELEASED...\n";
     UART_SendAndReadData(USART2, (const uint8_t *)error, strlen(error));
     LL_EXTI_ClearFlag_0_31(LL_EXTI_LINE_4);
